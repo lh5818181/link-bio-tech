@@ -2,6 +2,8 @@
 
 > Link na bio estilo cyberpunk/gamer · React + Vite + CSS Modules + Framer Motion
 
+🔗 **Demo ao vivo:** https://link-bio-tech.vercel.app/
+
 ---
 
 ## Instalação
@@ -18,7 +20,7 @@ npm run dev
 
 Edite **apenas** `src/data/config.js` — nome, bio, links, stack e projeto em destaque.
 
-Para trocar a foto, salve o arquivo em `public/avatar.jpg` e atualize o campo `avatar` no config.
+Para trocar a foto, atualize o campo `avatar` em `src/data/config.js` — pode ser uma URL ou um arquivo em `public/` (ex.: `/avatar.jpeg`).
 
 ---
 
@@ -73,7 +75,7 @@ src/
 **Luís Henrique** - Desenvolvedor Full-Stack
 
 - 📧 Email: lh5818181@gmail.com
-- 💼 LinkedIn: [https://www.linkedin.com/in/luis-henrique-fullstack/](https://linkedin.com)
-- 🐱 GitHub: [https://github.com/lh5818181](https://github.com)
+- 💼 LinkedIn: [https://www.linkedin.com/in/luis-henrique-fullstack/](https://www.linkedin.com/in/luis-henrique-fullstack/)
+- 🐱 GitHub: [https://github.com/lh5818181](https://github.com/lh5818181)
 
 ---
