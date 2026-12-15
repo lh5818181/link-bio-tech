@@ -5,8 +5,8 @@
 export const CONFIG = {
   name: 'Luis Henrique',
   shortName: 'LH',
-  title: 'Full Stack Developer',
-  bio: 'Construindo interfaces acessíveis e escaláveis com React & TypeScript. Apaixonado por código limpo e design.',
+  title: 'Desenvolvedor em formação',
+  bio: 'ADS · React · TypeScript — serviços, projetos e lives em um só lugar.',
   location: 'Recife · PE',
   email: 'lh5818181@gmail.com',
   phone: '+55 81 9 9942-9143',
@@ -14,6 +14,36 @@ export const CONFIG = {
 }
 
 export const LINKS = {
+  services: [
+    {
+      label: 'Assistente Virtual',
+      username: 'rotinas administrativas · a partir de R$ 40 · VintePila',
+      href: 'https://www.vintepila.com.br/freelancer/luis-j2qk/',
+      icon: '◎',
+      color: 'primary',
+    },
+    {
+      label: 'Cadastro de Produtos e Pedidos',
+      username: 'planilha pronta pra importar · a partir de R$ 50 · VintePila',
+      href: 'https://www.vintepila.com.br/freelancer/luis-j2qk/',
+      icon: '▦',
+      color: 'secondary',
+    },
+    {
+      label: 'Landing Pages',
+      username: 'ver demonstração ao vivo',
+      href: 'https://template-lp-two.vercel.app/',
+      icon: '⬡',
+      color: 'accent',
+    },
+    {
+      label: 'Portfólio Dev',
+      username: 'Cyberfolio · projetos React e TypeScript',
+      href: 'https://cyberfolio-five.vercel.app/',
+      icon: '◉',
+      color: 'primary',
+    },
+  ],
   social: [
     {
       label: 'GitHub',
@@ -35,6 +65,20 @@ export const LINKS = {
       href: 'https://cyberfolio-five.vercel.app/',
       icon: '◉',
       color: 'primary',
+    },
+    {
+      label: 'Twitch',
+      username: 'grifol7 · lives de jogos',
+      href: 'https://www.twitch.tv/grifol7',
+      icon: '▶',
+      color: 'accent',
+    },
+    {
+      label: 'YouTube',
+      username: 'Grifo L7 · cortes das lives',
+      href: 'https://www.youtube.com/@GrifoL7-d8n',
+      icon: '▷',
+      color: 'secondary',
     },
   ],
   contact: [
@@ -69,8 +113,8 @@ export const TECH_STACK = [
     items: ['Vite', 'Jest', 'Storybook', 'Git'],
   },
   {
-    category: 'Back',
-    items: ['Node.js', 'PostgreSQL', 'REST API'],
+    category: 'Back-end em estudo',
+    items: ['Java', 'Spring Boot (noções básicas)', 'REST API'],
   },
 ]
 

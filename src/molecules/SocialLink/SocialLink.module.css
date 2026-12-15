@@ -19,18 +19,18 @@
 }
 
 .primary:hover {
-  border-color: rgba(0, 255, 148, 0.4);
-  box-shadow: var(--glow-primary), inset 0 0 20px rgba(0, 255, 148, 0.03);
+  border-color: rgba(34, 211, 238, 0.5);
+  box-shadow: var(--glow-primary), inset 0 0 20px rgba(34, 211, 238, 0.04);
 }
 
 .secondary:hover {
-  border-color: rgba(0, 212, 255, 0.4);
-  box-shadow: var(--glow-secondary), inset 0 0 20px rgba(0, 212, 255, 0.03);
+  border-color: rgba(124, 58, 237, 0.5);
+  box-shadow: var(--glow-secondary), inset 0 0 20px rgba(124, 58, 237, 0.04);
 }
 
 .accent:hover {
-  border-color: rgba(255, 60, 172, 0.4);
-  box-shadow: var(--glow-accent), inset 0 0 20px rgba(255, 60, 172, 0.03);
+  border-color: rgba(225, 48, 108, 0.5);
+  box-shadow: var(--glow-accent), inset 0 0 20px rgba(225, 48, 108, 0.04);
 }
 
 .iconWrap {
@@ -56,8 +56,8 @@
   position: absolute;
   inset: 0;
   border-radius: var(--radius-sm);
-  background: rgba(0, 255, 148, 0.08);
-  border: 1px solid rgba(0, 255, 148, 0.15);
+  background: rgba(34, 211, 238, 0.08);
+  border: 1px solid rgba(34, 211, 238, 0.18);
 }
 
 .content {

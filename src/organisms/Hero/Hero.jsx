@@ -5,10 +5,10 @@ import StatusBadge from '../../atoms/StatusBadge/StatusBadge'
 import TypewriterText from '../../atoms/TypewriterText/TypewriterText'
 
 const ROLES = [
-  'Front-End Developer',
-  'React + TypeScript',
-  'UI Accessibility (WCAG)',
-  'Full Stack Jr.',
+  'ADS · React · TypeScript',
+  'Landing Pages',
+  'Assistente Virtual',
+  'Buscando estágio em programação',
 ]
 
 export default function Hero({ name, bio, avatar }) {
@@ -57,7 +57,7 @@ export default function Hero({ name, bio, avatar }) {
           animate={{ opacity: 1 }}
           transition={{ delay: 0.65 }}
         >
-          <StatusBadge label="Open to Work" color="primary" />
+          <StatusBadge label="Serviços e estágio" color="primary" />
         </motion.div>
       </div>
     </header>

@@ -41,8 +41,11 @@ export default function BioPage() {
           avatar={CONFIG.avatar}
         />
 
+        {/* Serviços */}
+        <LinksSection links={LINKS.services} title="Serviços" />
+
         {/* Social Links */}
-        <LinksSection links={LINKS.social} title="Redes Sociais" />
+        <LinksSection links={LINKS.social} title="Redes e Lives" />
 
         {/* Contact Links */}
         <LinksSection links={LINKS.contact} title="Contato" />
