@@ -2,7 +2,7 @@
 
 > Link na bio estilo cyberpunk/gamer · React + Vite + CSS Modules + Framer Motion
 
-🔗 **Demo ao vivo:** https://link-bio-tech.vercel.app/
+🔗 **Demo ao vivo:** https://link-bio-tech.pages.dev/
 
 ---
 
